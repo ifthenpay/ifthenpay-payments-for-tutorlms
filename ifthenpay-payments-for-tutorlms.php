@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: ifthenpay | Payments for Tutor LMS
- * Plugin URI: https://ifthenpay.com
+ * Plugin URI: https://github.com/ifthenpay/ifthenpay-payments-for-tutorlms
  * Description: Adds ifthenpay (card, Apple Pay, Google Pay, Cofidis, Pix, Multibanco, MB WAY) to Tutor LMS's native checkout via Pay by Link, with orders confirmed by ifthenpay's callback.
  * Version: 1.0.0
  * Requires at least: 6.4
